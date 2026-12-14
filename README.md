@@ -1,7 +1,7 @@
 
 # 🧩 Advent of Code 2025
 
-> **25 Days. 50 Puzzles. Countless lines of code.**
+> **12 Days. 24 Puzzles. Countless lines of code.**
 
 Welcome to my **Advent of Code 2025** repository! 🎄
 
@@ -62,19 +62,7 @@ I also coded a vscode like ui to display my solutions in a more interactive way.
 | Day 10 | ⬜ | ⬜ | [View](#) |
 | Day 11 | ⬜ | ⬜ | [View](#) |
 | Day 12 | ⬜ | ⬜ | [View](#) |
-| Day 13 | ⬜ | ⬜ | [View](#) |
-| Day 14 | ⬜ | ⬜ | [View](#) |
-| Day 15 | ⬜ | ⬜ | [View](#) |
-| Day 16 | ⬜ | ⬜ | [View](#) |
-| Day 17 | ⬜ | ⬜ | [View](#) |
-| Day 18 | ⬜ | ⬜ | [View](#) |
-| Day 19 | ⬜ | ⬜ | [View](#) |
-| Day 20 | ⬜ | ⬜ | [View](#) |
-| Day 21 | ⬜ | ⬜ | [View](#) |
-| Day 22 | ⬜ | ⬜ | [View](#) |
-| Day 23 | ⬜ | ⬜ | [View](#) |
-| Day 24 | ⬜ | ⬜ | [View](#) |
-| Day 25 | ⬜ | ⬜ | [View](#) |
+
 
 **Legend:** 🟩 Solved · ⬜ Pending
 
