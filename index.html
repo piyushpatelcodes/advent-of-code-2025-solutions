@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VSCode - piyushpatelcodes</title>
+    <link rel="icon" type="image/x-icon" href="./public/vscode.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <meta
+      name="description"
+      content="VS Code-style interactive developer Showcase by Piyush Patel (@piyushpatelcodes). Providing my Solutions for Advent of Code 2025 DSA Questions. Can Your faviorate Dev Build This."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://piyushpatelcodes.github.io/" />
+    <meta
+      property="og:title"
+      content="Piyush Patel • AdventOfCode25 • Solutions Showcase"
+    />
+    <meta
+      property="og:description"
+      content="VS Code-style interactive developer Showcase by Piyush Patel (@piyushpatelcodes). Providing my Solutions for Advent of Code 2025 DSA Questions."
+    />
+    <meta
+      property="og:image"
+      content="https://epiphragmal-lorretta-overliberally.ngrok-free.dev/public/og.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://piyushpatelcodes.github.io/" />
+    <meta name="twitter:title" content="Piyush Patel • Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="VS Code-style interactive developer Showcase by Piyush Patel (@piyushpatelcodes). Providing my Solutions for Advent of Code 2025 DSA Questions."
+    />
+    <meta
+      name="twitter:image"
+      content="https://piyushpatelcodes.github.io/public/og-image.png"
+    />
+
+    <meta property="og:AOC25showcase" content="piyushpatelcodes" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/ia-dark.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="start">
+      <div class="start-gradient"></div>
+      <h1>Click to Enter</h1>
+      <p style="opacity: 0.7">VSCode Environment</p>
+      <p style="opacity: 0.7">Advent Of Code 2025</p>
+    </div>
+
+    <div class="preloader">
+      <div class="preloader-revealer">
+        <img
+          src="./public/vscode.png"
+          alt="VS Code Logo"
+          style="margin-top: 30%; margin-left: 15%; width: 15%; opacity: 0.5"
+        />
+        <span class="developer-name">piyushpatelcodes</span>
+      </div>
+      <div class="preloader-copy">
+        <div class="preloader-copy-col">
+          <p>
+            Logging into GitHub... User: <strong>piyushpatelcodes</strong>...
+            Syncing Adventofcode25 repositories and fetching latest commits.
+          </p>
+        </div>
+        <div class="preloader-copy-col">
+          <p>
+            Fetching project files from the cloud...
+            <strong>vscode-env</strong> initialized successfully. Ready to write
+            code!
+          </p>
+        </div>
+      </div>
+      <div class="preloader-counter"><p>00</p></div>
+    </div>
+
+    <div id="main">
+      <div class="id-card-container">
+        <img
+          src="/public/single-idcard.webp"
+          alt="My ID Card"
+          class="id-card"
+        />
+      </div>
+
+      <div id="activity-bar">
+        <img style="width: 50%; border-radius: 12%" src="./public/vscode.png" />
+
+        <a
+          href="https://www.linkedin.com/in/piyushpatelcodes/"
+          target="_blank"
+          class="social-icon"
+          ><i class="fa-brands fa-linkedin"></i
+        ></a>
+        <a
+          href="https://github.com/piyushpatelcodes"
+          target="_blank"
+          class="social-icon"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a
+          href="https://piyushpatelcodes.notion.site/274227876587806681e4de4ba96ae232?v=2742278765878060ba16000ccc52ab0e"
+          target="_blank"
+          class="social-icon"
+          ><i class="fa-brands fa-notion"></i></a>
+        <img
+          class="trigger"
+          style="
+            width: 2.5%;
+            border-radius: 100%;
+            bottom: 0;
+            position: absolute;
+          "
+          src="/public/developer.jpeg"
+        />
+      </div>
+
+      <div id="sidebar">
+        <div id="sidebar-title">EXPLORER - AdventOfCode25</div>
+        <div id="sidebar-tree"></div>
+      </div>
+
+      <div id="editor">
+        <div id="editor-header">Welcome</div>
+        <div id="editor-container">
+          <div id="line-numbers"></div>
+          <pre><div id="vs-code-container" class="vs-code-container">
+  <div class="vs-code-image-container">
+    <img src="./public/vscode.png" alt="VS Code Logo" class="vs-code-image" />
+  </div>
+  
+  <div class="vs-code-command">
+    <div class="command-palette">
+      <span>Welcome to VS Code!</span><br/>
+      <span>Press <strong>Ctrl + X</strong> to Know About Developer.</span>
+    </div>
+  </div>
+</div><code id="code-content" class="language-javascript"></code></pre>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"
+      integrity="sha512-wOeEC+9qERAzhliwBFPDb6t8TiFFxdxG8vhK/Ygs7TuC44bpg8pg/X2/U/u+0X4fK05wb9id1EIipnF02+CFQw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script type="module" src="./index.js"></script>
+   
+  </body>
+</html>
