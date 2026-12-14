@@ -122,7 +122,7 @@ body {
   border-left: rgba(255, 255, 255, 0.216) 1px solid;
 }
 
-.file:hover {
+.file:hover, .file.active {
     background-color: #724d1342;
   /* background: #2a2d2e; */
   border-left: orange 2px solid;

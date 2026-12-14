@@ -201,6 +201,13 @@ function buildFiles(files, parentFolder = "", subfolderContainer) {
     fileEl.className = "file";
     fileEl.innerHTML = `<i class="fa-solid fa-file-code"></i> ${file}`;
     fileEl.onclick = () => {
+      document.querySelectorAll(".file.active").forEach(el => {
+        el.classList.remove("active");
+      });
+
+      // Highlight currently opened file
+      fileEl.classList.add("active");
+
       openFile(fullPath, files);
       removeImage();
     };
